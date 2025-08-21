@@ -1,10 +1,10 @@
-import { Button, Stack, Title } from '@mantine/core';
+import { Stack } from '@mantine/core';
+import { Form } from './Form';
 
 export default function App() {
   return (
     <Stack>
-      <Title order={1} mb="lg">Hello Mantine 👋</Title>
-      <Button color="blue">Click me</Button>
+      <Form/>
     </Stack>
   );
 }
